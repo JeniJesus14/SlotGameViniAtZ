@@ -1,0 +1,2 @@
+# SlotGameViniAtZ
+Gaming Purpose
